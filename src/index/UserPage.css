@@ -1,0 +1,29 @@
+.body {
+    background-color: pink;
+}
+
+/* .UserPage {
+    padding: 40px;
+    margin: 30px;
+    width: 300px;
+    background-color: white;
+    color: #000;
+    text-align: left;
+    border-radius: 20px;
+    transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(255, 114, 227, 0.981);
+} */
+
+
+.user-card {
+    padding: 40px;
+    margin: 30px;
+    width: 300px;
+    background-color: white;
+    color: #000;
+    text-align: left;
+    border-radius: 20px;
+    transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(255, 114, 227, 0.981);
+}
+

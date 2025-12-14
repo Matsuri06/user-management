@@ -1,0 +1,135 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Navigation Container */
+.web {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 15px 30px;
+    box-sizing: border-box;
+    max-width: 1200px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(255, 114, 227, 0.981);
+    border-radius: 20px;
+}
+
+/* Logo/Brand */
+.HomeWeb {
+    text-decoration: none;
+    color: #ff6bbc;
+    font-size: 24px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.HomeWeb:hover {
+    color: #ff4081;
+}
+
+/* Navigation Menu List */
+.web ul {
+    list-style: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+    gap: 30px;
+}
+
+.web ul li {
+    display: inline-block;
+}
+
+/* Navigation Links */
+.Home, .Next {
+    text-decoration: none;
+    color: #4169e1;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.Home:hover, .Next:hover {
+    color: #ff6b9d;
+    background: rgba(255, 107, 157, 0.1);
+    transform: translateY(-2px);
+}
+
+/* Active Link Effect */
+.Home::after, .Next::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: #ff6b9d;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.Home:hover::after, .Next:hover::after {
+    width: 80%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .web {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+    
+    .web ul {
+        gap: 15px;
+    }
+}
